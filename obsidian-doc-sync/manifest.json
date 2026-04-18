@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-doc-sync",
+	"name": "Doc Sync",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "One-way document sync: configure source → target file pairs and sync content manually.",
+	"author": "shuman",
+	"isDesktopOnly": true
+}

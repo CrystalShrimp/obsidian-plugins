@@ -1,0 +1,9 @@
+{
+    "id": "math-delimiter-converter",
+    "name": "数学公式格式转换",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "将不同样式的数学公式文本转换为适合 Obsidian 的 Markdown 公式格式，并支持按样例模式处理脏文本、英文括注和加粗标记。",
+    "author": "User",
+    "isDesktopOnly": false
+}

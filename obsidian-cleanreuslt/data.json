@@ -1,0 +1,6 @@
+{
+  "dropHorizontalRules": true,
+  "dropEnglishParenthetical": false,
+  "dropHighlightMarkers": true,
+  "cleanEmptyLines": true
+}

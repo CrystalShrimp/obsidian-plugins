@@ -1,0 +1,9 @@
+{
+	"id": "merge-markdown",
+	"name": "Markdown 合并工具",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "将指定文件夹下的所有 Markdown 文件合并为一个文件",
+	"author": "shuman",
+	"isDesktopOnly": false
+}

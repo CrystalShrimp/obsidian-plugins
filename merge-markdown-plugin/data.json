@@ -1,0 +1,9 @@
+{
+  "sourceFolder": "ForDev/cloudfare",
+  "outputFile": "merged-output.md",
+  "separator": "\n\n---\n\n",
+  "sortBy": "name",
+  "sortOrder": "asc",
+  "includeSubfolders": false,
+  "ignorePrefix": "2-"
+}
